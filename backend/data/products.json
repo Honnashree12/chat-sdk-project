@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Red Running Shoes",
+    "price": 1999
+  },
+  {
+    "id": 2,
+    "name": "Chocolate Cookies",
+    "price": 199
+  },
+  {
+    "id": 3,
+    "name": "Blue Sneakers",
+    "price": 1499
+  },
+  {
+    "id": 4,
+    "name": "White T Shirt",
+    "price": 499
+  }
+]
